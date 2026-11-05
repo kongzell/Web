@@ -14,6 +14,7 @@ app.use(cors())
 app.use(express.json())
 
 app.use('/images', express.static('image'))
+
 app.get('/products', function(req, res,next){
     connected.query(
         'SELECT * FROM `products`',
